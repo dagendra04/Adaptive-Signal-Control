@@ -1,0 +1,5 @@
+streamlit>=1.69
+numpy
+pandas
+scipy
+plotly
